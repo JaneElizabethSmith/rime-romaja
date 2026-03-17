@@ -5,7 +5,7 @@
    
 ## Installation   
 - Install RIME by performing the installation steps in the [following guide](https://www.mintimate.cc/en/guide/installRime.html)   
-- Copy the contents of all `.yaml` files in your RIME config folder   
+- Copy all `.yaml` files of this repository in your RIME config folder   
     - **Linux**: `~/.local/share/fcitx5/rime/`    
     - **Windows**: `C:\Users\<username>\AppData\Roaming\Rime`    
     - **MacOS**: `~/Library/Rime/`    
