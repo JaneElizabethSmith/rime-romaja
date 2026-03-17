@@ -1,0 +1,22 @@
+{
+  "name": "Korean Hanja 2 Japanese Shinjitai 4 Korean romaja input scheme",
+  "segmentation": {
+    "type": "mmseg",
+    "dict": {
+      "type": "text",
+      "file": "ShinjitaiPhrases_romaja.txt"
+    }
+  },
+  "conversion_chain": [{
+    "dict": {
+      "type": "group",
+      "dicts": [{
+        "type": "text",
+        "file": "ShinjitaiPhrases_romaja.txt"
+      }, {
+        "type": "text",
+        "file": "ShinjitaiVariants_romaja.txt"
+      }]
+    }
+  }]
+}

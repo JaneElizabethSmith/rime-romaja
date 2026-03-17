@@ -1,0 +1,15 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# Original work by: lazyfoxchan @ github
+
+---
+name: romaja
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: false
+import_tables:
+  - romaja.user
+  - romaja.hangul
+  - romaja.hanja
+...
