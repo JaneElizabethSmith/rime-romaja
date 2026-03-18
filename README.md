@@ -9,6 +9,7 @@
     - **Linux**: `~/.local/share/fcitx5/rime/`    
     - **Windows**: `C:\Users\<username>\AppData\Roaming\Rime`    
     - **MacOS**: `~/Library/Rime/`    
+    - **Android**: `~/Android/data/org.fcitx.fcitx5.android/files/data/rime/`    
 - In the config folder, create a `default.custom.yaml` and define the following entry   
     ```
     # default.custom.yaml
